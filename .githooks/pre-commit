@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Block the commit if the site would publish something broken (see scripts/check.mjs).
+exec node "$(git rev-parse --show-toplevel)/scripts/check.mjs"
